@@ -1,0 +1,8 @@
+שאלה 1
+PWD מראה לי איפה אני עכשיו 
+CD .. מחזיר אותי תקיה אחורה
+
+שאלה 2 
+MKDIR LOGS TOUCH LOGS.APP
+שאלה 3 
+ls 'la /etc> etc,list.txt
