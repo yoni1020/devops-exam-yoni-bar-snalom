@@ -1,0 +1,25 @@
+SELECT *
+FROM products;
+
+
+SELECT name, price
+FROM products
+WHERE category = 'Electronics';
+
+SELECT *
+FROM products
+WHERE price > 100;
+
+SELECT *
+FROM products
+WHERE in_stock = 0; 
+
+
+SELECT name
+FROM products
+WHERE id = 3;
+
+DELETE FROM products
+WHERE name = 'Pen';
+
+
